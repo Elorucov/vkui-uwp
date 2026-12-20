@@ -4,18 +4,9 @@
     xmlns:local="using:VK.VKUI.Controls">
 
     <ResourceDictionary.MergedDictionaries>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/CellButton.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Group.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/FlyoutPresenter.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Header.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/PageHeader.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/PageHeaderButton.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Placeholder.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Progress.xaml"/>
         <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/ScreenSpinnerPresenter.xaml"/>
         <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Snackbar.xaml"/>
         <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/Spinner.xaml"/>
         <ResourceDictionary Source="ms-appx:///VK.VKUI/Controls/VKIcon.xaml"/>
-        <ResourceDictionary Source="ms-appx:///VK.VKUI/Popups/Alert.xaml"/>
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>

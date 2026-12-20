@@ -52,6 +52,4 @@
         <Setter Property="LineHeight" Value="12"/>
         <Setter Property="LineStackingStrategy" Value="BlockLineHeight"/>
     </Style>
-    <FontFamily x:Key="VKSansDisplayRegular">ms-appx:///VK.VKUI/Fonts/VKSansDisplay/Regular.otf#VK Sans Display</FontFamily>
-    <FontFamily x:Key="VKSansDisplayBold">ms-appx:///VK.VKUI/Fonts/VKSansDisplay/Bold.otf#VK Sans Display</FontFamily>
 </ResourceDictionary>

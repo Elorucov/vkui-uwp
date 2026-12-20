@@ -12,7 +12,7 @@ namespace VK.VKUI.Controls
         #region Properties
 
         public static readonly DependencyProperty IdProperty =
-        DependencyProperty.Register(nameof(Id), typeof(VKIconName), typeof(Progress), new PropertyMetadata(VKIconName.None));
+        DependencyProperty.Register(nameof(Id), typeof(VKIconName), typeof(VKIcon), new PropertyMetadata(VKIconName.None));
 
         public VKIconName Id
         {

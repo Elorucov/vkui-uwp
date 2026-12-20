@@ -121,25 +121,11 @@
     <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="Controls\Header.cs" />
-    <Compile Include="Controls\HeaderStates.cs" />
-    <Compile Include="Popups\Alert.cs" />
-    <Compile Include="Controls\ButtonStates.cs" />
-    <Compile Include="Controls\CellButton.cs" />
-    <Compile Include="Controls\FlyoutPresenter.cs" />
-    <Compile Include="Controls\Group.cs" />
-    <Compile Include="Controls\PageHeader.cs" />
-    <Compile Include="Controls\PageHeaderButton.cs" />
-    <Compile Include="Controls\Placeholder.cs" />
-    <Compile Include="Controls\Progress.cs" />
     <Compile Include="Controls\ScreenSpinnerPresenter.cs" />
     <Compile Include="Controls\Snackbar.cs" />
     <Compile Include="Controls\Spinner.cs" />
     <Compile Include="Controls\VKIcon.cs" />
     <Compile Include="Controls\VKIconName.cs" />
-    <Compile Include="Converters\IconToDataTemplateConverter.cs" />
-    <Compile Include="Popups\Flyout.cs" />
-    <Compile Include="Popups\MenuFlyout.cs" />
     <Compile Include="Helpers\Shadow.cs" />
     <Compile Include="Popups\ScreenSpinner.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -152,42 +138,6 @@
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <Page Include="Controls\Header.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Popups\Alert.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\CellButton.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\FlyoutPresenter.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\Group.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\PageHeader.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\PageHeaderButton.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\Placeholder.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Include="Controls\Progress.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
     <Page Include="Controls\ScreenSpinnerPresenter.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -236,12 +186,6 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Fonts\VKSansDisplay\Bold.otf" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Fonts\VKSansDisplay\Regular.otf" />
   </ItemGroup>
   <ItemGroup>
     <SDKReference Include="WindowsMobile, Version=10.0.22621.0">
